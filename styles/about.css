@@ -1,0 +1,80 @@
+#about {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  > .row {
+    width: 90%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    > .col {
+      flex-basis: 45%;
+
+      > .text {
+        > p {
+          font-size: 2vw;
+        }
+
+        > h1 {
+          font-size: 4vw;
+          font-family: machinaLight;
+          font-weight: 550;
+          line-height: 5vw;
+        }
+
+        > .btn {
+          width: 250px;
+          height: 60px;
+          border: 1px solid var(--dcyan);
+          display: flex;
+          justify-content: center;
+          align-items: center;
+
+          span {
+            font-weight: 500;
+            text-transform: uppercase;
+          }
+        }
+      }
+    }
+
+    > .col:nth-child(1) {
+      position: sticky;
+      top: 0;
+      left: 0;
+    }
+
+    > .col:nth-child(2) {
+      flex-basis: 50%;
+      position: sticky;
+      top: 0;
+      left: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+
+      gap: 1.5vw;
+      > .card {
+        width: 500px;
+        height: 240px;
+        display: flex;
+        border: 1px solid var(--dcyan);
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 2vw;
+
+        .card-text {
+          flex-basis: 60%;
+        }
+
+        svg {
+          width: 6vw;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+:root {
+  --green: #f5f19c;
+  --white: #ffffff;
+  --black: #000000;
+  --cyan: #aedee0;
+  --dcyan: #132020;
+  --salmon: #ef9d71;
+  --dsalmon: #110b08;
+  --blue: #2544ee;
+  --purple: #704b98;
+}
+
+body[theme="black"] {
+  background-color: var(--black);
+}
+
+body[theme="cyan"] {
+  background-color: var(--cyan);
+}
+
+body[theme="salmon"] {
+  background-color: var(--salmon);
+}
+
+body[theme="white"] {
+  background-color: var(--white);
+}
+
+body[theme="black"] .section {
+  color: var(--white);
+}
+
+body[theme="cyan"] .section {
+  color: var(--dcyan);
+}
+
+body[theme="salmon"] .section {
+  color: var(--dsalmon);
+}

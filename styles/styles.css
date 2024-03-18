@@ -1,0 +1,32 @@
+@import "./home.css";
+@import "./themes.css";
+@import "./about.css";
+@import "./horizontal.css";
+@import url("https://fonts.cdnfonts.com/css/satoshi");
+*::selection {
+  background-color: salmon;
+}
+@font-face {
+  font-family: machinaLight;
+  src: url("/assets/fonts/machina-light.ttf");
+}
+
+@font-face {
+  font-family: machinaMedium;
+  src: url("/assets/fonts/machina-medium.ttf");
+}
+@font-face {
+  font-family: satoshi;
+  src: url("/assets/fonts/satoshi.ttf");
+}
+@font-face {
+  font-family: poppins;
+  src: url("/assets/fonts/poppins.ttf");
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: satoshi;
+}
