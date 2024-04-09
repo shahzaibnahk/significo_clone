@@ -1,0 +1,77 @@
+#teams {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+
+  .teams-col {
+    width: 95%;
+
+    .team {
+      width: 100%;
+      position: relative;
+      height: 150px;
+      border-bottom: 2px solid var(--black);
+
+      .base-layer {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        z-index: 2;
+        position: absolute;
+
+        top: 0;
+        left: 0;
+
+        > div {
+          display: flex;
+          gap: 3vw;
+          align-items: center;
+          font-family: machinaLight;
+
+          .sr {
+            font-size: 2vw;
+          }
+
+          .name {
+            font-size: 3vw;
+          }
+        }
+
+        .designation {
+          font-size: 1.5vw;
+          text-transform: uppercase;
+          font-weight: 600;
+        }
+      }
+      .blue-layer {
+        width: 100%;
+        height: 0%;
+        background-color: var(--blue);
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        z-index: 1;
+      }
+
+      > img {
+        width: 250px;
+        height: 250px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: center;
+        z-index: 3;
+        display: none;
+      }
+    }
+  }
+}
